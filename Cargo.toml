@@ -20,7 +20,7 @@ suite = []
 tcmalloc = ["dep:vyges-tcmalloc-lib"]
 
 [dependencies]
-vyges-layout = { git = "https://github.com/vyges-tools/layout", branch = "main" }
+vyges-layout = { git = "https://github.com/vyges-tools/layout", branch = "deck-tvf" } # back to main when layout deck-tvf merges
 vyges-events = { git = "https://github.com/vyges-tools/events", branch = "main", default-features = false }
 
 # The binary's allocator on Linux: the TCMalloc the reference links for all of its code (BUILD.bazel
