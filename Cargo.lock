@@ -135,12 +135,12 @@ dependencies = [
 [[package]]
 name = "vyges-geom"
 version = "0.1.56"
-source = "git+https://github.com/vyges-tools/geom?branch=deck-tvf#460604c41cea8634ce7b83462c35389359d5f5d3"
+source = "git+https://github.com/vyges-tools/geom?branch=main#5f9e382cde5c8eb96373b90a153c43e1ea582c78"
 
 [[package]]
 name = "vyges-layout"
 version = "0.1.56"
-source = "git+https://github.com/vyges-tools/layout?branch=deck-tvf#d889055b6078b0f2db7a0de2ad56ad4011263cc9"
+source = "git+https://github.com/vyges-tools/layout?branch=main#a8c141d3f6e335d2cef032d1a7d8e4ebb924c3d7"
 dependencies = [
  "miniz_oxide",
  "vyges-geom",
