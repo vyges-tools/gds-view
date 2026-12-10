@@ -115,8 +115,8 @@ checksum = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
 
 [[package]]
 name = "vyges-events"
-version = "0.1.56"
-source = "git+https://github.com/vyges-tools/events?branch=main#fbeaba52516c5a210cf37648edd1327f28596420"
+version = "0.1.57"
+source = "git+https://github.com/vyges-tools/events?branch=main#6a821f04a32071c278d50a6b4b81e76e49a1fd5e"
 dependencies = [
  "libc",
  "serde",
@@ -125,7 +125,7 @@ dependencies = [
 
 [[package]]
 name = "vyges-gds-view"
-version = "0.1.56"
+version = "0.1.57"
 dependencies = [
  "vyges-events",
  "vyges-layout",
@@ -134,13 +134,13 @@ dependencies = [
 
 [[package]]
 name = "vyges-geom"
-version = "0.1.56"
-source = "git+https://github.com/vyges-tools/geom?branch=main#5f9e382cde5c8eb96373b90a153c43e1ea582c78"
+version = "0.1.57"
+source = "git+https://github.com/vyges-tools/geom?branch=main#cf3e424f3892f60e5e053313d2fbf65ce5a23d6d"
 
 [[package]]
 name = "vyges-layout"
-version = "0.1.56"
-source = "git+https://github.com/vyges-tools/layout?branch=main#a8c141d3f6e335d2cef032d1a7d8e4ebb924c3d7"
+version = "0.1.57"
+source = "git+https://github.com/vyges-tools/layout?branch=main#eb483dabb914dce16122d5552848002410278075"
 dependencies = [
  "miniz_oxide",
  "vyges-geom",
